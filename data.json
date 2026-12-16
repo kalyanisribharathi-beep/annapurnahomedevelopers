@@ -64,7 +64,7 @@
       "period": "2019–2021",
       "year": "2019",
       "projectId": "sridhari-residency",
-      "title": "Sridhari Residency",
+      "title": "Sreedhari Residency",
       "location": "Poranki, Vijayawada",
       "scale": "5 Floors • 2 Flats per Floor",
       "status": "100% Sold Out",
@@ -113,7 +113,7 @@
     {
       "id": "sridhari-residency",
       "page": "sridhari-residency.html",
-      "name": "Sridhari Residency",
+      "name": "Sreedhari Residency",
       "location": "Poranki, Vijayawada",
       "type": "2 BHK Apartments",
       "configuration": "5 Floors (2 Flats per Floor)",
@@ -136,7 +136,7 @@
         { "title": "Reliable Groundwater", "detail": "Dependable year-round water availability supporting all households." },
         { "title": "East & West Facing", "detail": "Balanced daylight, morning breeze, and traditional Vastu orientation." }
       ],
-      "whatsappMessage": "Hello, I saw Sridhari Residency (Poranki, Vijayawada) and would like to inquire about upcoming 2 BHK projects from Annapurna Home Developers."
+      "whatsappMessage": "Hello, I saw Sreedhari Residency (Poranki, Vijayawada) and would like to inquire about upcoming 2 BHK projects from Annapurna Home Developers."
     },
     {
       "id": "annapurna-greens",
@@ -204,44 +204,51 @@
       "caption": "Full five-storey reinforced concrete frame and red-brick masonry."
     },
     {
+      "id": "bts-12",
+      "image": "assets/bts-12.jpeg",
+      "phase": "Stage 06 • Interior Masonry",
+      "title": "Precision Red-Brick Partition Walls",
+      "caption": "High-strength kiln-fired red-brick masonry and RCC ceiling slab curing."
+    },
+    {
       "id": "bts-9",
       "image": "assets/bts-9.jpeg",
-      "phase": "Stage 06 • Plastering",
+      "phase": "Stage 07 • Plastering",
       "title": "Exterior Scaffolding & Masonry Finish",
       "caption": "Skilled plastering execution across every elevation face."
     },
     {
       "id": "bts-10",
       "image": "assets/bts-10.jpeg",
-      "phase": "Stage 07 • Facade Prep",
+      "phase": "Stage 08 • Facade Prep",
       "title": "Full Facade Plaster & Plumbing Risers",
       "caption": "Completed exterior plastering and clean external plumbing lines."
     },
     {
       "id": "bts-6",
       "image": "assets/bts-6.jpeg",
-      "phase": "Stage 08 • Joinery",
+      "phase": "Stage 09 • Joinery",
       "title": "Carved Teak Main Door & Lobby",
       "caption": "Solid carved entrance door and finished granite corridor flooring."
     },
     {
       "id": "bts-4",
       "image": "assets/bts-4.jpeg",
-      "phase": "Stage 09 • Kitchens",
+      "phase": "Stage 10 • Kitchens",
       "title": "Modular Kitchen Woodwork & Granite",
       "caption": "Full-height loft storage, frosted cabinetry, and granite countertop."
     },
     {
       "id": "bts-5",
       "image": "assets/bts-5.jpeg",
-      "phase": "Stage 10 • Living Space",
+      "phase": "Stage 11 • Living Space",
       "title": "False Ceiling & Vitrified Flooring",
       "caption": "Spacious living & dining hall with recessed lighting and wall finish."
     },
     {
       "id": "bts-7",
       "image": "assets/bts-7.jpeg",
-      "phase": "Stage 11 • Handover Ready",
+      "phase": "Stage 12 • Handover Ready",
       "title": "Finished Crockery Unit & Interiors",
       "caption": "Completed 2 BHK interior ready for proud family handover."
     }
