@@ -1,0 +1,249 @@
+{
+  "company": {
+    "name": "Annapurna Home Developers",
+    "tagline": "Rooted in trust, built for tomorrow",
+    "secondaryMotto": "Strong Foundations for Happy Living",
+    "location": "Poranki, Vijayawada",
+    "phone": "+91 98484 20223",
+    "whatsapp": "919848420223",
+    "email": "annapurnahomedevelopers@gmail.com",
+    "logo": "assets/logo.jpeg.jpeg",
+    "heroImage": "assets/subhakaree.jpeg.jpeg",
+    "heroStats": [
+      { "value": "3", "label": "Residential Landmarks" },
+      { "value": "10+", "label": "Years of Trust" },
+      { "value": "100%", "label": "Vastu & Approved Layouts" }
+    ]
+  },
+  "builder": {
+    "name": "Chandra Sekhara Varma",
+    "role": "Managing Partner",
+    "photo": "assets/builder.jpeg.png",
+    "summary": "Combining premier engineering rigor with large-scale township execution experience, Chandra Sekhara Varma leads every Annapurna Home Developers project personally from foundation design to final handover.",
+    "education": [
+      {
+        "degree": "B.Tech",
+        "institution": "VR Siddhartha Engineering College, Vijayawada"
+      },
+      {
+        "degree": "M.Tech",
+        "institution": "NIT Warangal"
+      },
+      {
+        "degree": "MBA",
+        "institution": "Symbiosis, Pune"
+      }
+    ],
+    "experience": [
+      {
+        "company": "DLF",
+        "role": "Senior Project Manager"
+      },
+      {
+        "company": "Lanco Hills",
+        "role": "Deputy Manager"
+      },
+      {
+        "company": "GVK",
+        "role": "Senior Engineer"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "period": "2015–2017",
+      "year": "2015",
+      "projectId": "annapurna-greens",
+      "title": "Annapurna Greens",
+      "location": "Penamaluru, Chodavaram, Vijayawada",
+      "scale": "5 Floors • 4 Flats per Floor",
+      "status": "100% Sold Out",
+      "milestone": "Established our foundation of trust with a 20-home green residential community that sold out rapidly."
+    },
+    {
+      "period": "2019–2021",
+      "year": "2019",
+      "projectId": "sridhari-residency",
+      "title": "Sridhari Residency",
+      "location": "Poranki, Vijayawada",
+      "scale": "5 Floors • 2 Flats per Floor",
+      "status": "100% Sold Out",
+      "milestone": "Expanded into Poranki with low-density 2 BHK living, delivered on schedule and 100% sold out."
+    },
+    {
+      "period": "2024–2025",
+      "year": "2024",
+      "projectId": "subhakaree-residency",
+      "title": "Subhakaree Residency",
+      "location": "Poranki, Vijayawada",
+      "scale": "2 BHK Apartments",
+      "status": "Very Few Flats Left • Filling Fast",
+      "milestone": "Flagship Vastu-compliant 2 BHK elevation in Poranki with modern architectural precision and rapid demand."
+    }
+  ],
+  "projects": [
+    {
+      "id": "subhakaree-residency",
+      "page": "subhakaree-residency.html",
+      "name": "Subhakaree Residency",
+      "location": "Poranki, Vijayawada",
+      "type": "2 BHK Apartments",
+      "configuration": "East & West Facing 2 BHK",
+      "years": "2024–2025",
+      "status": "Very Few Flats Left • Filling Fast",
+      "statusTone": "high-demand",
+      "demandBadge": "High Demand",
+      "image": "assets/subhakaree.jpeg.jpeg",
+      "description": "Designed for serene family living in Poranki, Vijayawada, Subhakaree Residency brings together East and West facing Vastu-compliant 2 BHK homes, abundant 24/7 water supply, and crisp modern architectural lines.",
+      "highlights": [
+        "East & West facing Vastu-compliant 2 BHKs",
+        "Abundant groundwater & 24/7 water facility",
+        "Approved layout with clear documentation",
+        "Peaceful green surroundings in Poranki",
+        "Filling very fast — limited units remaining"
+      ],
+      "amenities": [
+        { "title": "100% Vastu Compliance", "detail": "East & West facing floor plans for natural light and cross ventilation." },
+        { "title": "24/7 Water Facility", "detail": "Abundant sweet groundwater borewell backed by continuous overhead supply." },
+        { "title": "Approved Layout", "detail": "Clear title and sanctioned residential building plan for hassle-free home loans." },
+        { "title": "Peaceful Neighborhood", "detail": "Calm residential pocket surrounded by greenery in Poranki, Vijayawada." }
+      ],
+      "whatsappMessage": "Hello, I am interested in the 2 BHK apartments at Subhakaree Residency (Poranki, Vijayawada). Please share availability and floor plan details."
+    },
+    {
+      "id": "sridhari-residency",
+      "page": "sridhari-residency.html",
+      "name": "Sridhari Residency",
+      "location": "Poranki, Vijayawada",
+      "type": "2 BHK Apartments",
+      "configuration": "5 Floors (2 Flats per Floor)",
+      "years": "2019–2021",
+      "status": "100% Sold Out",
+      "statusTone": "sold-out",
+      "demandBadge": "Delivered On Time",
+      "image": "assets/sridhari.jpeg.jpeg",
+      "description": "A boutique low-density apartment community in Poranki featuring just 2 spacious 2 BHK flats per floor across 5 levels, completed on schedule and cherished by all resident families.",
+      "highlights": [
+        "Completed on time (2019–2021)",
+        "5 Floors with 2 Flats per Floor for extra privacy",
+        "East & West facing Vastu-aligned layouts",
+        "Reliable abundant groundwater",
+        "Peaceful residential community — 100% sold out"
+      ],
+      "amenities": [
+        { "title": "Low-Density Living", "detail": "Only 2 apartments per floor ensuring quiet privacy and open ventilation." },
+        { "title": "On-Schedule Handover", "detail": "Constructed and handed over on commitment between 2019 and 2021." },
+        { "title": "Reliable Groundwater", "detail": "Dependable year-round water availability supporting all households." },
+        { "title": "East & West Facing", "detail": "Balanced daylight, morning breeze, and traditional Vastu orientation." }
+      ],
+      "whatsappMessage": "Hello, I saw Sridhari Residency (Poranki, Vijayawada) and would like to inquire about upcoming 2 BHK projects from Annapurna Home Developers."
+    },
+    {
+      "id": "annapurna-greens",
+      "page": "annapurna-greens.html",
+      "name": "Annapurna Greens",
+      "location": "Penamaluru, Chodavaram, Vijayawada",
+      "type": "2 BHK Apartments",
+      "configuration": "5 Floors (4 Flats per Floor)",
+      "years": "2015–2017",
+      "status": "100% Sold Out",
+      "statusTone": "sold-out",
+      "demandBadge": "Legacy Landmark",
+      "image": "assets/annapurna greens.jpeg.jpeg",
+      "description": "Our inaugural residential landmark near Penamaluru, Chodavaram, Vijayawada. Built between 2015 and 2017 amid lush greenery and peaceful surroundings, Annapurna Greens sold out within very few years.",
+      "highlights": [
+        "Legacy project (2015–2017) — sold out within very few years",
+        "5 Floors (4 Flats per Floor) well-planned community",
+        "East & West facing 2 BHK homes",
+        "Lush greenery & peaceful surroundings",
+        "Approved layout with abundant groundwater"
+      ],
+      "amenities": [
+        { "title": "Lush Green Surroundings", "detail": "Set in a calm, tree-lined environment around Penamaluru & Chodavaram." },
+        { "title": "Approved Layout", "detail": "Fully sanctioned design built with uncompromised structural quality." },
+        { "title": "Abundant Groundwater", "detail": "Strong water table delivering reliable supply year after year." },
+        { "title": "East & West Facing", "detail": "Thoughtfully oriented 2 BHK apartments welcoming natural light." }
+      ],
+      "whatsappMessage": "Hello, I admired Annapurna Greens and would like to know about current 2 BHK availability with Annapurna Home Developers."
+    }
+  ],
+  "constructionBts": [
+    {
+      "id": "bts-1",
+      "image": "assets/bts-1.jpeg",
+      "phase": "Stage 01 • Geotechnical",
+      "title": "Soil Testing & Auger Boring",
+      "caption": "On-site soil strata verification before foundation excavation."
+    },
+    {
+      "id": "bts-2",
+      "image": "assets/bts-2.jpeg",
+      "phase": "Stage 02 • Foundation",
+      "title": "Heavy-Gauge Footing & Column Rebar",
+      "caption": "Deep structural steel reinforcement mat and column cages on PCC bed."
+    },
+    {
+      "id": "bts-8",
+      "image": "assets/bts-8.jpeg",
+      "phase": "Stage 03 • Plinth Grid",
+      "title": "Plinth Beams & Column Layout",
+      "caption": "Precision plinth beam grid with continuous water curing across the footprint."
+    },
+    {
+      "id": "bts-3",
+      "image": "assets/bts-3.jpeg",
+      "phase": "Stage 04 • Curing",
+      "title": "Column Curing & Stilt Bed",
+      "caption": "Burlap-wrapped RCC column curing for maximum concrete strength."
+    },
+    {
+      "id": "bts-11",
+      "image": "assets/bts-11.jpeg",
+      "phase": "Stage 05 • Superstructure",
+      "title": "5-Floor RCC & Brickwork",
+      "caption": "Full five-storey reinforced concrete frame and red-brick masonry."
+    },
+    {
+      "id": "bts-9",
+      "image": "assets/bts-9.jpeg",
+      "phase": "Stage 06 • Plastering",
+      "title": "Exterior Scaffolding & Masonry Finish",
+      "caption": "Skilled plastering execution across every elevation face."
+    },
+    {
+      "id": "bts-10",
+      "image": "assets/bts-10.jpeg",
+      "phase": "Stage 07 • Facade Prep",
+      "title": "Full Facade Plaster & Plumbing Risers",
+      "caption": "Completed exterior plastering and clean external plumbing lines."
+    },
+    {
+      "id": "bts-6",
+      "image": "assets/bts-6.jpeg",
+      "phase": "Stage 08 • Joinery",
+      "title": "Carved Teak Main Door & Lobby",
+      "caption": "Solid carved entrance door and finished granite corridor flooring."
+    },
+    {
+      "id": "bts-4",
+      "image": "assets/bts-4.jpeg",
+      "phase": "Stage 09 • Kitchens",
+      "title": "Modular Kitchen Woodwork & Granite",
+      "caption": "Full-height loft storage, frosted cabinetry, and granite countertop."
+    },
+    {
+      "id": "bts-5",
+      "image": "assets/bts-5.jpeg",
+      "phase": "Stage 10 • Living Space",
+      "title": "False Ceiling & Vitrified Flooring",
+      "caption": "Spacious living & dining hall with recessed lighting and wall finish."
+    },
+    {
+      "id": "bts-7",
+      "image": "assets/bts-7.jpeg",
+      "phase": "Stage 11 • Handover Ready",
+      "title": "Finished Crockery Unit & Interiors",
+      "caption": "Completed 2 BHK interior ready for proud family handover."
+    }
+  ]
+}

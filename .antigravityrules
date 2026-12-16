@@ -1,0 +1,28 @@
+# Annapurna Home Developers — Permanent Project Rules
+
+1. **Strict Light Mode Only**:
+   - Use pure white (`#FFFFFF`), warm alabaster (`#FAF9F6`), deep slate (`#0F172A`), and terracotta orange (`#EA580C`) matching the Annapurna logo.
+   - Never add dark mode, dark themes, or theme toggles.
+
+2. **Never Modify Original Photos**:
+   - Never edit, retouch, filter, rename, or regenerate any image inside `assets/`.
+   - Keep every original photo file 100% untouched; only frame or crop via CSS (`object-fit: cover; object-position: center 25%;` for cards/slides, and `object-fit: contain;` inside the Lightbox modal).
+
+3. **Builder Portrait Placement**:
+   - Keep Chandra Sekhara Varma's portrait (`assets/builder.jpeg.png`) small and tucked into the bottom-right corner of the hero visual (never centered).
+   - Frame cleanly from the chest up using `object-fit: cover; object-position: center 20%;`.
+
+4. **Location Text**:
+   - Display the company's operating area strictly as `"Poranki, Vijayawada"`.
+   - Never label it as an `"Office Address"`.
+
+5. **Easy-Update Data Architecture**:
+   - Store all company info, timeline milestones, project statuses, `constructionBts` gallery items, and image filenames inside `data.json`.
+   - Future updates (including adding more `bts-*` photos) must only require editing `data.json` and adding images to `assets/`.
+
+6. **Mixed Aspect Ratio & Lightbox Standard**:
+   - Frame project card thumbnails (`aspect-ratio: 4 / 3`) and Construction BTS carousel slides (`aspect-ratio: 16 / 10` desktop, `4 / 3` mobile) uniformly using `object-fit: cover; object-position: center 25%;`.
+   - Clicking or tapping any Construction BTS slide or apartment detail photo opens the full-image Lightbox modal (`object-fit: contain; max-height: 85vh; max-width: 92vw`) with Next/Previous and Close controls.
+
+7. **Direct Builder Contact**:
+   - Every `"Contact Builder"` button must directly trigger `tel:+919848420223`, alongside direct WhatsApp (`https://wa.me/919848420223`) and email (`mailto:annapurnahomedevelopers@gmail.com`) links.
